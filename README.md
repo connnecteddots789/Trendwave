@@ -1,30 +1,47 @@
 # Trendwave
 
-**[Open Trendwave](https://trendwave-yt.pages.dev/)** · [India](https://trendwave-yt.pages.dev/?country=IN) · [United States](https://trendwave-yt.pages.dev/?country=US) · [Bangladesh](https://trendwave-yt.pages.dev/?country=BD) · [Pakistan](https://trendwave-yt.pages.dev/?country=PK)
+**[Open Trendwave](https://trendwave-yt.pages.dev/)** · 108 countries and regions · No sign-in
 
-My YouTube homepage is good at showing me more of what I already watch. I built Trendwave to answer a different question. **What are people watching elsewhere?**
+My YouTube homepage knows my taste. I built Trendwave because I wanted to know **what I was missing in other parts of the world.**
 
-Choose from 108 countries and regions to explore up to 25 ranked videos per chart. No account required.
+Pick a country to explore its YouTube chart. Many charts now feature **100+ videos**. Each video appears once, and the list ends when we run out of results for that region.
 
-[![Illustrated Trendwave preview showing the India chart, category filters and four ranked videos](preview.svg)](https://trendwave-yt.pages.dev/)
+[![Trendwave’s India chart sorted by Fastest rising. Video number 82 leads with nearly 6 million views gained in 24 hours.](preview.svg)](https://trendwave-yt.pages.dev/?country=IN)
 
-*Illustration based on a snapshot of the India chart. Open the live site for current rankings.*
+*Illustration of India’s chart on December 22, 2026. The video ranked #82 picked up 5.97 million views worldwide in a day. That put it first in Fastest rising. The badge still shows its regional rank.*
 
-## Try it
+## Explore the charts
 
-1. Open [India](https://trendwave-yt.pages.dev/?country=IN) and [the US](https://trendwave-yt.pages.dev/?country=US) in separate tabs. See which videos appear on both charts.
-2. Choose a category or search the current chart for a channel.
-3. Sort by **Most viewed**. The rank badges stay in place so you can see how worldwide views differ from regional popularity.
-4. Bookmark a video to keep it in this browser, or share the page URL to send someone the same country chart.
+| What do you want to know? | What to try |
+| --- | --- |
+| What just made the chart? | Select **New entries** to see videos that joined since the previous daily update. |
+| What’s taking off? | Sort by **Fastest rising** to see which videos gained the most worldwide views in 24 hours. |
+| What’s popular locally? | Choose **Chart rank**. Switch to **Most viewed** to compare worldwide totals, or **Newest** for recent uploads. |
+| Where’s that video? | Filter by category or search titles and channels across the full chart, including videos you haven’t scrolled to yet. |
 
-## What the numbers mean
+Bookmark videos in **Saved** or share a country link. Bookmarks and country preferences stay in your browser.
 
-[TrendTube’s public API](https://trendtube.adaptivemind.tech/api-docs) supplies regional rankings and worldwide view counts. Its [charts refresh several times a day](https://trendtube.adaptivemind.tech/tools). “Checked” shows when Trendwave retrieved the data. The time beside each video shows when it was uploaded.
+## Jump to a country
 
-## Under the hood
+These counts are from December 22, 2026. Each link opens the current chart.
 
-- **Country checks.** If the feed returns a different region than the one requested, Trendwave rejects the response. It shows a dated copy of the requested chart when available or explains that the chart is unavailable.
-- **Caching.** A serverless worker combines simultaneous requests for the same chart. The browser remembers recent results and checks for updates while the page is open.
-- **Local bookmarks.** Saved videos and country preferences stay in the browser. Trendwave never needs access to your YouTube account.
+| Chart | Videos | New entries |
+| --- | ---: | ---: |
+| [India](https://trendwave-yt.pages.dev/?country=IN) | 122 | 61 |
+| [United States](https://trendwave-yt.pages.dev/?country=US) | 116 | 71 |
+| [Bangladesh](https://trendwave-yt.pages.dev/?country=BD) | 109 | 13 |
+| [Pakistan](https://trendwave-yt.pages.dev/?country=PK) | 113 | 21 |
+| [United Kingdom](https://trendwave-yt.pages.dev/?country=GB) | 124 | 87 |
+| [Japan](https://trendwave-yt.pages.dev/?country=JP) | 124 | 75 |
 
-I built the interface with HTML, CSS and JavaScript and used Codex to help implement and test it. This repository contains the project overview and illustration. The [live website](https://trendwave-yt.pages.dev/) is public, and the development repository is private.
+## How Trendwave ranks videos
+
+Trendwave combines public regional video and music charts from [ChartsList](https://chartslist.com/youtube/) and [TrendTube](https://trendtube.adaptivemind.tech/api-docs). Regional position carries the most weight. New entries and videos gaining views quickly get a boost. View counts measure worldwide activity.
+
+When a video appears in both the Indian and US feeds, Trendwave keeps it where it ranks more strongly. If a refresh fails, a dated copy of the same country’s chart can take its place.
+
+Trendwave caches recent results and loads more videos as you scroll. Switch countries and the page ignores late responses from the previous chart.
+
+---
+
+I built Trendwave with HTML, CSS and JavaScript. Codex helped with implementation and testing. The [live site](https://trendwave-yt.pages.dev/) runs on Cloudflare Pages. This repository contains the showcase and illustration. The app source stays private.

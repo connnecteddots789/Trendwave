@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="612" viewBox="0 0 1200 612">
-<title>Trendwave • India chart illustration</title>
+<title>Trendwave · Fastest rising in India</title>
+<desc>Illustrated chart for December 22, 2026. Of 122 videos, the one ranked 82 gained the most worldwide views in one day.</desc>
 <defs>
- <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#661634"/><stop offset=".54" stop-color="#fc763d"/><stop offset="1" stop-color="#ffdb78"/></linearGradient>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#401547"/><stop offset=".54" stop-color="#fc614c"/><stop offset="1" stop-color="#ffdb78"/></linearGradient>
  <linearGradient id="fade" x2="0" y2="1"><stop stop-color="#080811" stop-opacity="0"/><stop offset="1" stop-color="#080811"/></linearGradient>
  <linearGradient id="night" x2="1" y2="1"><stop stop-color="#141337"/><stop offset="1" stop-color="#6371e9"/></linearGradient>
  <clipPath id="art"><rect x="44" y="224" width="628" height="350" rx="18"/></clipPath>
@@ -15,30 +16,70 @@
 <text x="346" y="51" fill="#bdff55">Trending</text><path d="M345 85H423" stroke="#bdff55" stroke-width="3"/>
 <text x="470" y="51" fill="#abb1be">Saved</text>
 </g>
-<g fill="#1a1b20" stroke="#33353c"><rect x="840" y="21" width="316" height="45" rx="12"/><rect x="259" y="105" width="176" height="53" rx="13"/></g>
+<g fill="#1a1b20" stroke="#33353c"><rect x="840" y="21" width="316" height="45" rx="12"/><rect x="259" y="105" width="188" height="53" rx="13"/></g>
 <g stroke="#c6c8cf" stroke-width="2" fill="none"><circle cx="865" cy="42" r="7"/><path d="m870 47 6 6"/></g>
 <text x="891" y="50" font-size="17" fill="#b2b7c2">Search videos or channels</text>
-<text x="44" y="146" font-size="41" font-weight="bold" letter-spacing="-1.6">Trending in</text>
+<text x="44" y="146" font-size="39" font-weight="bold" letter-spacing="-1.6">Trending in</text>
 <path fill="#fff" d="M277 120h36v24h-36z"/><path fill="#ff9636" d="M277 120h36v8h-36z"/><path fill="#199a47" d="M277 136h36v8h-36z"/><circle cx="295" cy="132" r="3.5" fill="none" stroke="#16369d"/>
 <text x="326" y="142" font-size="31" font-weight="bold">India</text>
-<path d="m396 128 8 8 8-8" fill="none" stroke="#bdff55" stroke-width="3"/>
-<g fill="#1b1d22"><rect x="44" y="174" width="128" height="34" rx="17" fill="#bdff55"/><rect x="184" y="174" width="98" height="34" rx="17"/><rect x="294" y="174" width="110" height="34" rx="17"/><rect x="416" y="174" width="189" height="34" rx="17"/><rect x="617" y="174" width="150" height="34" rx="17"/><rect x="779" y="174" width="97" height="34" rx="17"/><rect x="1027" y="174" width="129" height="34" rx="9"/></g>
-<g font-size="16" text-anchor="middle" font-weight="bold"><text x="108" y="197" fill="#161718">All videos</text><text x="233" y="197">Music</text><text x="349" y="197">Gaming</text><text x="510" y="197">Film &amp; Animation</text><text x="692" y="197">Entertainment</text><text x="827" y="197">Sports</text><text x="1092" y="197">Chart rank</text></g>
+<path d="m409 128 8 8 8-8" fill="none" stroke="#bdff55" stroke-width="3"/>
+<g fill="#1b1d22" stroke="#303239">
+ <rect x="44" y="174" width="156" height="36" rx="18" fill="#bdff55" stroke="none"/>
+ <rect x="210" y="174" width="149" height="36" rx="18"/>
+ <rect x="369" y="174" width="99" height="36" rx="18"/>
+ <rect x="478" y="174" width="107" height="36" rx="18"/>
+ <rect x="595" y="174" width="176" height="36" rx="18"/>
+ <rect x="781" y="174" width="159" height="36" rx="18"/>
+ <rect x="975" y="174" width="181" height="36" rx="9" fill="#0c0d10"/>
+</g>
+<g fill="none" stroke="#d3d5da" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M57 185h5v5h-5zM66 185h5v5h-5zM57 194h5v5h-5zM66 194h5v5h-5z" stroke="#17191d"/>
+ <path d="M233 185a7 7 0 1 0 7 7m-7-3v4l3 2m3-12v6m-3-3h6"/>
+ <path d="M992 187h13m-13 5h9m-9 5h5m127-7 6 6 6-6"/>
+</g>
+<rect x="155" y="181" width="35" height="22" rx="7" fill="#a3d94d"/>
+<g font-size="16" text-anchor="middle" font-weight="bold">
+ <text x="116" y="197" font-size="15" fill="#161718">All videos</text>
+ <text x="172" y="197" fill="#161718" font-size="14">122</text>
+ <text x="295" y="198">New entries</text>
+ <text x="419" y="198">Music</text>
+ <text x="531" y="198">Gaming</text>
+ <text x="683" y="198">Film &amp; Animation</text>
+ <text x="860" y="198">Entertainment</text>
+ <text x="1066" y="198">Fastest rising</text>
+</g>
 <g clip-path="url(#art)">
 <rect x="44" y="224" width="628" height="350" fill="url(#sky)"/>
-<circle cx="397" cy="374" r="114" fill="#ffdf88"/>
-<path fill="#ba3c35" d="M44 305 160 360 239 332 365 408 503 355 550 361 672 274V574H44Z"/>
-<path fill="#81243d" d="M44 360 145 413 260 394 388 441 464 420 672 371V574H44Z"/>
-<path fill="#391733" d="M44 386 166 432 320 458 395 440 468 456 672 399V574H44Z"/>
-<path fill="#201331" d="M318 453h26v-22h12v-15h10v-19h8v-18h9v-19h8l6-27 6 27h8v19h9v18h8v19h10v15h12v22h26v22H318Z"/>
-<path d="M44 469Q267 427 483 458T672 421V574H44Z" fill="#161125"/>
-<path d="M194 310q15-7 28 4 5-16 23-19M248 337q12-5 21 4 7-11 19-11M522 303q14-10 24-2 6-11 20-13" stroke="#351832" stroke-width="4" fill="none"/>
-<rect x="44" y="387" width="628" height="187" fill="url(#fade)"/>
+<circle cx="393" cy="359" r="103" fill="#ffe69d"/>
+<g fill="#ff8960"><path d="M283 328h215v4H283zM280 344h217v6H280zM280 361h220v8H280zM285 380h216v10H285z"/></g>
+<path fill="#b63449" d="M44 311 190 362 239 325 365 408 486 350 550 361 672 274V574H44Z"/>
+<path fill="#69204b" d="M44 348 145 395 264 362 363 409 498 382 672 329V574H44Z"/>
+<path fill="#281536" d="M44 355 168 401 307 413 383 406 471 411 672 354V574H44Z"/>
+<path fill="#41204c" d="M350 402h54l320 145H-80Z"/>
+<path fill="#ffc876" d="M349 402 54 526H8Zm55 0 266 119h39Z"/>
+<path fill="#ffd8a7" d="M370 405h4l-3 6h-6Zm-12 15h8l-7 16h-14Zm-23 31h18l-18 40h-34Zm52-46h4l5 6h-6Zm10 15h8l12 16h-14Zm21 31h18l34 40h-34Z"/>
+<g fill="#211531">
+ <path d="M169 393q2-57-19-98l8-3q23 36 25 103Z"/>
+ <path d="M154 301q-27-37-65-16 35-3 51 14-37-7-51 27 25-23 56-20-23 9-18 42 7-26 27-37 30 6 45 31 0-29-33-41 26-11 56 2-23-28-59-11 7-30 28-36-34-5-37 45Z"/>
+ <path d="M583 389q-6-34 8-70l5 1q-8 37-5 70Z"/>
+ <path d="M592 324q-24-30-48-12 22-5 38 10-28-1-31 22 17-18 40-16 11 7 12 28 9-19-2-30 19-3 37 13-8-22-33-20 18-9 37-6-20-18-44 3-3-18-16-26Z"/>
 </g>
-<rect x="63" y="243" width="56" height="34" rx="9" fill="#bdff55"/><text x="91" y="267" font-size="21" font-weight="bold" text-anchor="middle" fill="#111">#1</text>
-<circle cx="98" cy="514" r="29"/><path fill="#121317" d="M91 501l20 13-20 13Z"/>
-<text x="147" y="510" font-size="29" font-weight="bold">THE SOUL OF YELLAMMA</text>
-<text x="147" y="541" font-size="19" fill="#d6d7dc">T-Series Telugu · 2.5M views</text>
+<ellipse cx="380" cy="471" rx="129" ry="10" fill="#150f21"/>
+<path d="M293 422 326 386 342 382H417L434 387 465 422 474 436 469 473H444L440 464H320L316 473H290L285 437Z" fill="#19132d" stroke="#ff9666" stroke-width="3"/>
+<path d="M313 414 333 390H427L448 414Z" fill="#794068"/>
+<path d="M331 394h97l3 4H328Zm-7 9h111l3 4H321Z" fill="#241a3d"/>
+<path fill="#dd2462" d="M285 429 301 420H460L474 429 470 454 454 462H304L288 454Z"/>
+<path fill="#301833" d="M290 431H469L460 447H298Z"/>
+<path fill="#ffed99" d="M297 435H354L351 442H302Zm107 0H462L457 442H407Z"/>
+<rect x="364" y="444" width="30" height="11" rx="2" fill="#f8ce9d"/>
+<rect x="44" y="427" width="628" height="147" fill="url(#fade)"/>
+</g>
+<rect x="63" y="243" width="85" height="34" rx="9" fill="#bdff55"/>
+<path d="m75 264 6-7 4 4 8-8m-6 0h6v6" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="267" font-size="21" font-weight="bold" fill="#111">#82</text>
+<circle cx="96" cy="519" r="28"/><path fill="#121317" d="M89 506l20 13-20 13Z"/>
+<text x="140" y="514" font-size="26" letter-spacing="-.6" font-weight="bold">$100 Every Second You Survive 6 Stars</text>
+<text x="140" y="543" font-size="18" fill="#e6e6eb">MrBeast Gaming · 31.6M views · <tspan fill="#bdff55">+6M in 24h</tspan></text>
 <g transform="translate(698 224)">
 <rect width="180" height="106" rx="12" fill="url(#night)"/>
 <path d="M24 84 113 16l42 10-28 58Z" fill="#9296ff"/><path d="M61 106 113 16 66 22 11 93Z" fill="#5158c7"/><path d="M85 34 130 57 85 80Z"/>
@@ -46,8 +87,26 @@
 <path fill="#15878c" d="M0 173 54 145 120 187 180 147v65H0Z"/>
 <path fill="#21223a" d="M80 178h21l60 50H19Z"/><path d="M90 181v47" stroke="#fff" stroke-dasharray="9 6" stroke-width="3"/>
 <rect y="244" width="180" height="106" rx="12" fill="#ae3c45"/>
-<circle cx="110" cy="297" r="46" fill="#251826"/><circle cx="110" cy="297" r="34" fill="none" stroke="#684151" stroke-width="6"/><circle cx="110" cy="297" r="16" fill="#ffaf5a"/><circle cx="110" cy="297" r="4" fill="#241526"/>
+<path fill="#f87f55" d="M0 323 47 274 68 302 127 256 180 313v26H0Z"/>
+<path fill="#482041" d="M0 323 47 292 95 330 136 287 180 315v23H0Z"/>
+<rect x="62" y="274" width="76" height="57" rx="4" fill="#241728"/>
+<path d="M62 285h76M63 265l73-11" fill="none" stroke="#ffd48c" stroke-width="9" />
+<path d="m66 280 9 10m12-10 9 10m12-10 9 10m12-10 9 10M66 269l7-11m13 9 7-12m13 9 7-12m13 9 7-12" fill="none" stroke="#241728" stroke-width="7"/>
+<path d="m93 299 17 10-17 10Z" fill="#fff"/>
 <g fill="#101115"><rect x="8" y="8" width="42" height="28" rx="7"/><rect x="8" y="130" width="42" height="28" rx="7"/><rect x="8" y="252" width="42" height="28" rx="7"/></g>
-<g font-weight="bold" font-size="17"><text x="18" y="28">#2</text><text x="18" y="150">#3</text><text x="18" y="272">#4</text></g>
-<g font-size="21" font-weight="bold"><text x="199" y="32">Dada Release Trailer</text><text x="199" y="154">GTA 5 LIVE Gameplay</text><text x="199" y="276">Raghukula Tilaka</text></g>
-<g font-size="17" fill="#b8bbc6"><text x="199" y="61">Vriddhi Cinemas</text><text x="199" y="85">4M views</text><text x="199" y="183">PAJI IS LIVE</text><text x="199" y="207">4.7M views</text><text x="199" y="305">Saregama Telugu</text><text x="199" y="329">5.3M views</text></g></g></g></svg>
+
+<g font-weight="bold" font-size="17"><text x="18" y="28">#9</text><text x="18" y="150">#4</text><text x="18" y="272">#3</text></g>
+<g font-size="21" font-weight="bold">
+ <text x="199" y="32">G2 THUNDER</text>
+ <text x="199" y="154">GTA 5 LIVE Gameplay</text>
+ <text x="199" y="276">Dada Release Trailer</text>
+</g>
+<g font-size="17" fill="#b8bbc6">
+ <text x="199" y="61">People Media Factory</text>
+ <text x="199" y="85">6.1M views · <tspan fill="#bdff55">+5.8M in 24h</tspan></text>
+ <text x="199" y="183">PAJI IS LIVE</text>
+ <text x="199" y="207">4.7M views · <tspan fill="#bdff55">+4.7M in 24h</tspan></text>
+ <text x="199" y="305">Vriddhi Cinemas</text>
+ <text x="199" y="329">4.2M views · <tspan fill="#bdff55">+4.2M in 24h</tspan></text>
+</g>
+</g></g></svg>
